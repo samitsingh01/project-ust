@@ -19,7 +19,7 @@ spec:
         - name: docker-hub-secret
       containers:
         - name: api-gateway
-          image: samitsinghhh/api-gateway:v2
+          image: samitsinghhh/api-gateway:v3
           imagePullPolicy: Always
           ports:
             - containerPort: 8000

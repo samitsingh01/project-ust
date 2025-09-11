@@ -26,7 +26,7 @@ spec:
           mountPath: /app/uploads
       containers:
         - name: file-service
-          image: samitsinghhh/file-service:v2
+          image: samitsinghhh/file-service:v3
           imagePullPolicy: Always
           ports:
             - containerPort: 7000
